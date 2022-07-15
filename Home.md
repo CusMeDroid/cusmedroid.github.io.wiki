@@ -3,7 +3,6 @@ This CusMeDroid page.
 
 Cusmedroid is an android studio application development project name. the name was created by iyortml alias suryo dwijayanto. Initially cusmedroid was a custom rom project on android, at that time in 2014 - 2015 cusmedroid was still looking for identity, until now in 2022 - then cusmedroid will be the unique name of me who doesn't have a team.
 
-
 ## Application Android
 >**[Rumah Sayur Bogor](https://sites.google.com/view/rumahsayurbogor)**
 
@@ -21,3 +20,6 @@ Cusmedroid is an android studio application development project name. the name w
 ## Recruit
 want to recruit me in your project?
 >**[My CV](https://cusmedroid.github.io/curriculum-vitae/suryodwijayanto/)**
+
+# Open Source Android Studio
+>**[Preview](https://cusmedroid.github.io/android-studio/)**
